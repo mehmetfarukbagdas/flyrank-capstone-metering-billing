@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+billing.db
+*.egg-info/
+.venv/
+venv/
+.DS_Store
